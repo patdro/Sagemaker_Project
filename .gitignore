@@ -1,0 +1,15 @@
+# Ignore data, models, and large binaries
+*.zip
+*.tar.gz
+*.pb
+*.ckpt
+*.h5
+*.onnx
+*.tflite
+*.json
+*.csv
+*.parquet
+__pycache__/
+.ipynb_checkpoints/
+.env
+OpenCV/pretrained_model/
